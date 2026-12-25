@@ -1,0 +1,32 @@
+﻿modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="dragonmeleecycle"
+version="${file.jarVersion}"
+displayName="Dragon Melee Cycle"
+description='''
+Temporarily disables dragon melee attacks for 10 seconds if a dragon fails to land a melee hit within 10 seconds, while keeping breath attacks and other AI active.
+'''
+
+[[dependencies.dragonmeleecycle]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dragonmeleecycle]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dragonmeleecycle]]
+    modId="iceandfire"
+    mandatory=true
+    versionRange="[2.1.13,)"
+    ordering="AFTER"
+    side="BOTH"

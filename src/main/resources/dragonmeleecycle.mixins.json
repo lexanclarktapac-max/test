@@ -1,0 +1,15 @@
+﻿{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.dragonmeleecycle.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dragonmeleecycle.refmap.json",
+  "mixins": [
+    "EntityDragonBaseMixin",
+    "DragonAIAttackMeleeMixin",
+    "DragonMeleeAttackMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
