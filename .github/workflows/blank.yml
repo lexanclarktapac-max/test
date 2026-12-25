@@ -28,7 +28,7 @@ jobs:
           PROJECT_DIR=$(dirname "$(find . -maxdepth 3 -name build.gradle | head -n 1)")
           mkdir -p "$PROJECT_DIR/libs"
           IAF_URL=$(curl -fsSL -A "dragon-melee-cycle/1.0" "https://api.modrinth.com/v2/version/EzN8KQYF" | jq -r '([.files[] | select(.primary == true)][0] // .files[0]).url')
-          CIT_URL=$(curl -fsSL -A "dragon-melee-cycle/1.0" "https://api.modrinth.com/v2/version/oD1qDb1C" | jq -r '([.files[] | select(.primary == true)][0] // .files[0]).url')
+          CIT_URL=$(curl -fsSL -A "dragon-melee-cycle/1.0" "https://api.modrinth.com/v2/version/mL5pYWWo" | jq -r '([.files[] | select(.primary == true)][0] // .files[0]).url')
           curl -fSL -A "dragon-melee-cycle/1.0" -o "$PROJECT_DIR/libs/iceandfire-2.1.13.jar" "$IAF_URL"
           curl -fSL -A "dragon-melee-cycle/1.0" -o "$PROJECT_DIR/libs/citadel-2.6.2.jar" "$CIT_URL"
 
