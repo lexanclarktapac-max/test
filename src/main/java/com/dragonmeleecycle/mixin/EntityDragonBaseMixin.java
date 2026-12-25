@@ -86,7 +86,7 @@ public abstract class EntityDragonBaseMixin implements IMeleeCycleDragon {
         }
 
         LivingEntity target = self.getTarget();
-        if (target == null || !target.isAlive() || self.isSleeping() || self.isOrderedToSit()) {
+        if (target == null || !target.isAlive() || self.isSleeping()) {
             this.dmc$meleeAttemptTicks = 0;
             return;
         }
