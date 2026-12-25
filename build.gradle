@@ -1,4 +1,4 @@
-﻿plugins {
+plugins {
     id 'eclipse'
     id 'idea'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
@@ -47,10 +47,10 @@ repositories {
         url = 'https://repo.spongepowered.org/repository/maven-public/'
     }
     maven {
-        name = 'CurseMaven'
-        url = 'https://cursemaven.com'
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
         content {
-            includeGroup 'curse.maven'
+            includeGroup 'maven.modrinth'
         }
     }
 }
@@ -58,9 +58,9 @@ repositories {
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
-    // Ice and Fire 2.1.13-1.20.1-beta-5 and Citadel 2.6.2-1.20.1
-    implementation fg.deobf("curse.maven:ice-and-fire-dragons-264231:5633453")
-    implementation fg.deobf("curse.maven:citadel-331936:6702068")
+    // Ice and Fire 2.1.13-1.20.1-beta-5 and Citadel 2.6.2 (1.20.1) via Modrinth Maven
+    implementation fg.deobf("maven.modrinth:LVnvHVBp:EzN8KQYF")
+    implementation fg.deobf("maven.modrinth:jJfV67b1:oD1qDb1C")
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }
