@@ -27,6 +27,6 @@ Temporarily disables dragon melee attacks for 10 seconds if a dragon fails to la
 [[dependencies.dragonmeleecycle]]
     modId="iceandfire"
     mandatory=true
-    versionRange="[2.1.13,)"
+    versionRange="[2.1.12,)"
     ordering="AFTER"
     side="BOTH"
