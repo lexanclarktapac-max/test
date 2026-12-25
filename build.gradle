@@ -46,21 +46,16 @@ repositories {
         name = 'SpongePowered'
         url = 'https://repo.spongepowered.org/repository/maven-public/'
     }
-    maven {
-        name = 'Modrinth'
-        url = 'https://api.modrinth.com/maven'
-        content {
-            includeGroup 'maven.modrinth'
-        }
+    flatDir {
+        dir 'libs'
     }
 }
 
 dependencies {
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
-    // Ice and Fire 2.1.13-1.20.1-beta-5 and Citadel 2.6.2 (1.20.1) via Modrinth Maven
-    implementation fg.deobf("maven.modrinth:LVnvHVBp:EzN8KQYF")
-    implementation fg.deobf("maven.modrinth:jJfV67b1:oD1qDb1C")
+    implementation fg.deobf("blank:iceandfire:2.1.13")
+    implementation fg.deobf("blank:citadel:2.6.2")
 
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }
